@@ -1,10 +1,8 @@
-import {
-  type ViennaLocation,
-} from "../../helpers/what3words";
+import type { ViennaLocation } from "@/app/helpers/ViennaLocation";
 import CopilotMap from "./CopilotMap";
-import What3WordsLink from "../util/What3WordsLink";
+import MapPin from "../util/MapPin";
 
-const locations: {
+const mapPinLocations: {
   name: ViennaLocation;
   left: string;
   top: string;
@@ -12,7 +10,7 @@ const locations: {
   { name: "Schonbrunn Palace", left: "19%", top: "61%" },
   { name: "Schonbrunn Zoo", left: "26%", top: "39%" },
   { name: "National Library", left: "58%", top: "55%" },
-  { name: "St Stephens", left: "78%", top: "44%" },
+  { name: "St Stephen's Cathedral", left: "78%", top: "44%" },
   { name: "Naschmarkt", left: "46%", top: "79%" },
   { name: "Hotel", left: "78%", top: "77%" },
 ];
@@ -23,12 +21,12 @@ export default function AttractionMap() {
       <div className="mb-4">
         <h2
           id="attraction-map-title"
-          className="text-2xl font-semibold tracking-tight"
+          className="text-2xl font-semibold tracking-tight text-amber-700 dark:text-amber-400"
         >
-          Map
+          [PH] Map
         </h2>
         <p className="mt-1 text-sm text-zinc-600">
-          Select a pin to open its what3words location.
+          Select a pin to get directions.
         </p>
       </div>
 
@@ -39,12 +37,8 @@ export default function AttractionMap() {
       >
         <CopilotMap />
 
-        {locations.map(({ name, left, top }) => (
-          <What3WordsLink
-            key={name}
-            location={name}
-            style={{ left, top }}
-          />
+        {mapPinLocations.map(({ name, left, top }) => (
+          <MapPin key={name} location={name} style={{ left, top }} />
         ))}
       </div>
     </section>

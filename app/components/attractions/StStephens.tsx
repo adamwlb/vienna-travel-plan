@@ -1,7 +1,12 @@
+import ContentSection from "../common/ContentSection";
+
 export default function StStephens() {
-    return (
-        <div>
-            <h3>St. Stephen&apos;s Cathedral</h3>
-        </div>
-    )
+  return (
+    <ContentSection title="St. Stephen's Cathedral">
+      <p>
+        Roman Catholic Church built on the ruins of two earlier churches, famous
+        for its multi-coloured tile roof and 137-foot high south tower.
+      </p>
+    </ContentSection>
+  );
 }

@@ -1,7 +1,9 @@
+import ContentSection from "../common/ContentSection";
+
 export default function Naschmarkt() {
   return (
-    <div>
-      <h3>Naschmarkt</h3>
-    </div>
+    <ContentSection title="Naschmarkt">
+      <p>Amazing street food!</p>
+    </ContentSection>
   );
 }

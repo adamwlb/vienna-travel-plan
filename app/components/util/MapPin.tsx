@@ -1,23 +1,18 @@
 import type { CSSProperties } from "react";
-import {
-  getWhat3WordsUrl,
-  type ViennaLocation,
-} from "../../helpers/what3words";
+import type { ViennaLocation } from "@/app/helpers/ViennaLocation";
+import { getGoogleMapsUrl } from "@/app/helpers/maps";
 
 type What3WordsLinkProps = {
   location: ViennaLocation;
   style?: CSSProperties;
 };
 
-export default function What3WordsLink({
-  location,
-  style,
-}: What3WordsLinkProps) {
+export default function MapPin({ location, style }: What3WordsLinkProps) {
   return (
     <a
-      aria-label={`Open ${location} in what3words`}
+      aria-label={`Open ${location} in Google Maps`}
       className="group absolute z-10 flex -translate-x-1/2 -translate-y-1/2 flex-col items-center gap-1 text-center focus-visible:rounded-lg focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-emerald-900"
-      href={getWhat3WordsUrl(location)}
+      href={getGoogleMapsUrl(location)}
       rel="noopener noreferrer"
       style={style}
       target="_blank"
