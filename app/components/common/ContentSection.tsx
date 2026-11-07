@@ -2,13 +2,13 @@ import type { ReactNode } from "react";
 
 type ContentSectionProps = {
   title: string;
-  headingLevel?: 2 | 3;
+  headingLevel: 2 | 3;
   children: ReactNode;
 };
 
 export default function ContentSection({
   title,
-  headingLevel = 3,
+  headingLevel,
   children,
 }: ContentSectionProps) {
   const Heading = headingLevel === 2 ? "h2" : "h3";

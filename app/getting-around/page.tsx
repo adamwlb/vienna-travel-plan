@@ -11,16 +11,13 @@ export default function GettingAroundPage() {
     >
       <div className="mt-8 space-y-4">
         <InfoCard>
-          <ContentSection title="Getting around the city" headingLevel={2}>
+          <ContentSection title="The city" headingLevel={2}>
             <p className="text-zinc-600 dark:text-zinc-300">
               Vienna is very well connected via metro.
             </p>
-            <p className="pt-2 text-sm font-semibold tracking-wide text-zinc-700 dark:text-zinc-300">
-              Public transport pass
-            </p>
             <p className="text-zinc-600 dark:text-zinc-300">
-              A 7 day flexible pass (7 Tage Wien) is available through the
-              WienMobil app.
+              A 7 day flexible pass public transport pass (7 Tage Wien) is
+              available through the WienMobil app.
             </p>
           </ContentSection>
         </InfoCard>

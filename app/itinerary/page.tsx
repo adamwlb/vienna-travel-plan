@@ -31,7 +31,7 @@ export default function ItineraryPage() {
           <WineTour />
         </ItineraryDay>
         <ItineraryDay day={4}>
-          <ContentSection title="Free day!">
+          <ContentSection title="Free day!" headingLevel={3}>
             <p>Whatever you would like.</p>
           </ContentSection>
         </ItineraryDay>

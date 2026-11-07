@@ -2,12 +2,12 @@ import type { CSSProperties } from "react";
 import type { ViennaLocation } from "@/app/helpers/ViennaLocation";
 import { getGoogleMapsUrl } from "@/app/helpers/maps";
 
-type What3WordsLinkProps = {
+type MapPinProps = {
   location: ViennaLocation;
   style?: CSSProperties;
 };
 
-export default function MapPin({ location, style }: What3WordsLinkProps) {
+export default function MapPin({ location, style }: MapPinProps) {
   return (
     <a
       aria-label={`Open ${location} in Google Maps`}

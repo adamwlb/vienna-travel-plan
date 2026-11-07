@@ -25,7 +25,7 @@ export default function AttractionMap() {
         >
           [PH] Map
         </h2>
-        <p className="mt-1 text-sm text-zinc-600">
+        <p className="max-w-md text-sm leading-8 text-zinc-600 dark:text-zinc-400">
           Select a pin to get directions.
         </p>
       </div>
