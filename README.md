@@ -2,7 +2,7 @@ This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-
 
 ## Hosting
 
-This website is hosted on Google Cloud via Firebase
+This website is hosted on Google Cloud via Firebase.
 You can see it at https://vienna-travel-plan.web.app/
 
 ## Development

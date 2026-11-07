@@ -16,6 +16,9 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Vienna Travel Guide",
   description: "The companion site for our Vienna trip.",
+  robots: {
+    index: false,
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
