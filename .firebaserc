@@ -1,5 +1,14 @@
 {
   "projects": {
     "default": "vienna-travel-plan"
+  },
+  "targets": {
+    "vienna-travel-plan": {
+      "hosting": {
+        "travel-guide": [
+          "fab-30-guide"
+        ]
+      }
+    }
   }
 }

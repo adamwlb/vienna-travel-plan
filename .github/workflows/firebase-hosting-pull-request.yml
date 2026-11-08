@@ -19,3 +19,4 @@ jobs:
           repoToken: ${{ secrets.GITHUB_TOKEN }}
           firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_VIENNA_TRAVEL_PLAN }}
           projectId: vienna-travel-plan
+          target: travel-guide
