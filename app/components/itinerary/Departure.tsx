@@ -1,6 +1,6 @@
 import { PlaneTakeoff } from "lucide-react";
-import ContentSection from "../components/common/ContentSection";
-import MapPin from "../components/util/MapPin";
+import ContentSection from "../common/ContentSection";
+import MapPin from "../util/MapPin";
 
 export default function Departure() {
   return (

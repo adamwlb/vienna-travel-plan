@@ -1,5 +1,5 @@
-import ContentSection from "../components/common/ContentSection";
-import MapPin from "../components/util/MapPin";
+import ContentSection from "../common/ContentSection";
+import MapPin from "../util/MapPin";
 import { LibraryBig } from "lucide-react";
 
 export default function NationalLibrary() {

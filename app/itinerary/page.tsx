@@ -1,14 +1,14 @@
-import Naschmarkt from "./Naschmarkt";
-import NationalLibrary from "./NationalLibrary";
-import SchonbrunnPalace from "./SchonbrunnPalace";
-import StStephens from "./StStephens";
-import WineTour from "./WineTour";
-import ItineraryDay from "./ItineraryDay";
+import Naschmarkt from "../components/itinerary/Naschmarkt";
+import NationalLibrary from "../components/itinerary/NationalLibrary";
+import SchonbrunnPalace from "../components/itinerary/SchonbrunnPalace";
+import StStephens from "../components/itinerary/StStephens";
+import WineTour from "../components/itinerary/WineTour";
+import ItineraryDay from "../components/itinerary/ItineraryDay";
 import PageLayout from "../components/common/PageLayout";
-import SchonbrunnZoo from "./SchonbrunnZoo";
-import Arrival from "./Arrival";
-import Departure from "./Departure";
-import FreeDay from "./FreeDay";
+import SchonbrunnZoo from "../components/itinerary/SchonbrunnZoo";
+import Arrival from "../components/itinerary/Arrival";
+import Departure from "../components/itinerary/Departure";
+import FreeDay from "../components/itinerary/FreeDay";
 
 export default function ItineraryPage() {
   return (

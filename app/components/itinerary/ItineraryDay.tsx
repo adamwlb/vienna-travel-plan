@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import InfoCard from "../components/common/InfoCard";
+import InfoCard from "../common/InfoCard";
 
 export default function ItineraryDay({
   day,

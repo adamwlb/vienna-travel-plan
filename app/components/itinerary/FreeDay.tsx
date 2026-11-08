@@ -1,5 +1,5 @@
 import { LayoutFreeform } from "lucide-react";
-import ContentSection from "../components/common/ContentSection";
+import ContentSection from "../common/ContentSection";
 
 export default function FreeDay() {
   return (
