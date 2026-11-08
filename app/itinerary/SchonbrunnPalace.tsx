@@ -1,11 +1,13 @@
-import ContentSection from "../common/ContentSection";
-import MapPin from "../util/MapPin";
+import ContentSection from "../components/common/ContentSection";
+import MapPin from "../components/util/MapPin";
+import { Castle } from "lucide-react";
 
 export default function SchonbrunnPalace() {
   return (
     <ContentSection
       title="Schonbrunn Palace"
       headingLevel={3}
+      icon={<Castle aria-hidden="true" className="size-5 shrink-0" />}
       button={<MapPin location="Schonbrunn Palace" />}
     >
       <p>

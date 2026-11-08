@@ -1,13 +1,14 @@
-import Naschmarkt from "../components/attractions/Naschmarkt";
-import NationalLibrary from "../components/attractions/NationalLibrary";
-import SchonbrunnPalace from "../components/attractions/SchonbrunnPalace";
-import StStephens from "../components/attractions/StStephens";
-import WineTour from "../components/attractions/WineTour";
+import Naschmarkt from "./Naschmarkt";
+import NationalLibrary from "./NationalLibrary";
+import SchonbrunnPalace from "./SchonbrunnPalace";
+import StStephens from "./StStephens";
+import WineTour from "./WineTour";
 import ItineraryDay from "./ItineraryDay";
-import ContentSection from "../components/common/ContentSection";
 import PageLayout from "../components/common/PageLayout";
-import SchonbrunnZoo from "../components/attractions/SchonbrunnZoo";
-import MapPin from "../components/util/MapPin";
+import SchonbrunnZoo from "./SchonbrunnZoo";
+import Arrival from "./Arrival";
+import Departure from "./Departure";
+import FreeDay from "./FreeDay";
 
 export default function ItineraryPage() {
   return (
@@ -17,10 +18,7 @@ export default function ItineraryPage() {
     >
       <div className="mt-8 space-y-5">
         <ItineraryDay day={0}>
-          <div className="flex flex-wrap items-center justify-between gap-3">
-            <p>Arrive in Vienna and check into the hotel.</p>
-            <MapPin location="Hotel" />
-          </div>
+          <Arrival />
         </ItineraryDay>
         <ItineraryDay day={1}>
           <SchonbrunnPalace />
@@ -35,15 +33,10 @@ export default function ItineraryPage() {
           <WineTour />
         </ItineraryDay>
         <ItineraryDay day={4}>
-          <ContentSection title="Free day!" headingLevel={3}>
-            <p>Whatever you would like.</p>
-          </ContentSection>
+          <FreeDay />
         </ItineraryDay>
         <ItineraryDay day={5}>
-          <div className="flex flex-wrap items-center justify-between gap-3">
-            <p>Check out and head to the airport.</p>
-            <MapPin location="Airport" />
-          </div>
+          <Departure />
         </ItineraryDay>
       </div>
     </PageLayout>

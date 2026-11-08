@@ -1,11 +1,13 @@
-import ContentSection from "../common/ContentSection";
-import MapPin from "../util/MapPin";
+import ContentSection from "../components/common/ContentSection";
+import MapPin from "../components/util/MapPin";
+import { Church } from "lucide-react";
 
 export default function StStephens() {
   return (
     <ContentSection
       title="St. Stephen's Cathedral"
       headingLevel={3}
+      icon={<Church aria-hidden="true" className="size-5 shrink-0" />}
       button={<MapPin location="St Stephen's Cathedral" />}
     >
       <p>

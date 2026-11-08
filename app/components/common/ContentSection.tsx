@@ -3,6 +3,7 @@ import type { ReactNode } from "react";
 type ContentSectionProps = {
   title: string;
   headingLevel: 2 | 3;
+  icon?: ReactNode;
   button?: ReactNode;
   children: ReactNode;
 };
@@ -10,21 +11,20 @@ type ContentSectionProps = {
 export default function ContentSection({
   title,
   headingLevel,
+  icon,
   button: action,
   children,
 }: ContentSectionProps) {
   const Heading = headingLevel === 2 ? "h2" : "h3";
-  const headingColor =
-    headingLevel === 2
-      ? "text-amber-700 dark:text-amber-400"
-      : "text-amber-600 dark:text-amber-500";
+  const headingColor = "text-amber-700 dark:text-amber-400";
 
   return (
     <section className="grid gap-3 sm:grid-cols-[minmax(0,1fr)_auto] sm:items-center">
       <div className="min-w-0 space-y-1">
         <Heading
-          className={`text-xl font-semibold tracking-tight ${headingColor}`}
+          className={`flex items-center gap-2 text-xl font-semibold tracking-tight ${headingColor}`}
         >
+          {icon}
           {title}
         </Heading>
         {children}

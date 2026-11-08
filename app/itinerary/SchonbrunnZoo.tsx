@@ -1,11 +1,13 @@
-import ContentSection from "../common/ContentSection";
-import MapPin from "../util/MapPin";
+import ContentSection from "../components/common/ContentSection";
+import MapPin from "../components/util/MapPin";
+import { Panda } from "lucide-react";
 
 export default function SchonbrunnZoo() {
   return (
     <ContentSection
       title="Schonbrunn Zoo"
       headingLevel={3}
+      icon={<Panda aria-hidden="true" className="size-5 shrink-0" />}
       button={<MapPin location="Schonbrunn Zoo" />}
     >
       <p>
