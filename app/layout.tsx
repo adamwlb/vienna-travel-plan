@@ -9,7 +9,7 @@ const dmSans = DM_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "Birthday Travel Guide",
+  title: "Your Travel Guide",
   description: "The companion site for a special birthday trip.",
   robots: {
     index: false,

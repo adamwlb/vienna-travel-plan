@@ -19,7 +19,6 @@ export default function Navigation() {
     >
       <div className="mx-auto flex w-full max-w-3xl flex-wrap items-center justify-between gap-4 px-6 py-4">
         <Link
-          aria-label="Birthday Trip home"
           className="flex items-center gap-2 font-semibold tracking-tight text-red-700 dark:text-red-400"
           href="/"
         >
@@ -32,7 +31,7 @@ export default function Navigation() {
             <path d={SHIELD_PATH} />
             <path d={CROSS_PATH} fill="white" />
           </svg>
-          <span>Birthday Trip</span>
+          <span>Your Travel Guide</span>
         </Link>
         <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
           {navItems.map(({ label, href, icon: Icon }) => (
