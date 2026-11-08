@@ -1,7 +1,6 @@
 import PageLayout from "../components/common/PageLayout";
 import ContentSection from "../components/common/ContentSection";
 import InfoCard from "../components/common/InfoCard";
-import AttractionMap from "../components/map/AttractionMap";
 
 export default function GettingAroundPage() {
   return (
@@ -30,7 +29,6 @@ export default function GettingAroundPage() {
           </ContentSection>
         </InfoCard>
       </div>
-      <AttractionMap />
     </PageLayout>
   );
 }

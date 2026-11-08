@@ -7,6 +7,7 @@ import ItineraryDay from "./ItineraryDay";
 import ContentSection from "../components/common/ContentSection";
 import PageLayout from "../components/common/PageLayout";
 import SchonbrunnZoo from "../components/attractions/SchonbrunnZoo";
+import MapPin from "../components/util/MapPin";
 
 export default function ItineraryPage() {
   return (
@@ -16,7 +17,10 @@ export default function ItineraryPage() {
     >
       <div className="mt-8 space-y-5">
         <ItineraryDay day={0}>
-          <p>Arrive in Vienna and check into the hotel.</p>
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <p>Arrive in Vienna and check into the hotel.</p>
+            <MapPin location="Hotel" />
+          </div>
         </ItineraryDay>
         <ItineraryDay day={1}>
           <SchonbrunnPalace />
@@ -36,7 +40,10 @@ export default function ItineraryPage() {
           </ContentSection>
         </ItineraryDay>
         <ItineraryDay day={5}>
-          <p>Check out and head to the airport.</p>
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <p>Check out and head to the airport.</p>
+            <MapPin location="Airport" />
+          </div>
         </ItineraryDay>
       </div>
     </PageLayout>

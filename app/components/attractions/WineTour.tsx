@@ -1,10 +1,21 @@
 import ContentSection from "../common/ContentSection";
+import MapPin from "../util/MapPin";
 
 export default function WineTour() {
   return (
     <ContentSection title="Wine Tour" headingLevel={3}>
       <p>Visit Heurigers (wine taverns) on a walk.</p>
-      <p>Grinzing -&gt; Nussberg Hill -&gt; Nussdorf</p>
+      <div className="flex flex-wrap items-center gap-2">
+        <MapPin location="Grinzing" label="Grinzing" />
+        <span aria-hidden="true" className="text-zinc-500">
+          →
+        </span>
+        <MapPin location="Nussberg Hall" label="Nussberg" />
+        <span aria-hidden="true" className="text-zinc-500">
+          →
+        </span>
+        <MapPin location="Nussdorf" label="Nussdorf" />
+      </div>
     </ContentSection>
   );
 }
