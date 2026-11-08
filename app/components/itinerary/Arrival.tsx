@@ -1,6 +1,6 @@
 import { PlaneLanding } from "lucide-react";
 import ContentSection from "../common/ContentSection";
-import MapPin from "../util/MapPin";
+import MapPin from "../common/MapPin";
 
 export default function Arrival() {
   return (

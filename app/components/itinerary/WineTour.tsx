@@ -1,5 +1,5 @@
 import ContentSection from "../common/ContentSection";
-import MapPin from "../util/MapPin";
+import MapPin from "../common/MapPin";
 import { Wine } from "lucide-react";
 
 export default function WineTour() {

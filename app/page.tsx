@@ -1,4 +1,4 @@
-import Countdown from "./components/util/Countdown";
+import Countdown from "./components/home/Countdown";
 import SurpriseDestination from "./components/home/SurpriseDestination";
 
 export default function Home() {

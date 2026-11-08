@@ -12,10 +12,7 @@ import FreeDay from "../components/itinerary/FreeDay";
 
 export default function ItineraryPage() {
   return (
-    <PageLayout
-      title="Itinerary"
-      description="My suggested itinerary for the trip."
-    >
+    <PageLayout title="Itinerary" description="My suggested itinerary.">
       <div className="mt-8 space-y-5">
         <ItineraryDay day={0}>
           <Arrival />
