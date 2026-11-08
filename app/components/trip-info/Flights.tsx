@@ -16,7 +16,7 @@ export default function Flights() {
       <div className="mt-4 grid divide-y divide-red-200 sm:grid-cols-2 sm:divide-x sm:divide-y-0 dark:divide-red-900/70">
         <div className="py-3 first:pt-0 sm:py-0 sm:pr-5">
           <p className="text-xs font-semibold tracking-[0.16em] text-red-700 uppercase dark:text-red-400">
-            Outbound
+            Outbound 15/4
           </p>
           <div className="mt-3 flex flex-wrap items-center gap-2">
             <span className="text-sm text-zinc-600 dark:text-zinc-300">
@@ -46,7 +46,7 @@ export default function Flights() {
         </div>
         <div className="py-3 last:pb-0 sm:py-0 sm:pl-5">
           <p className="text-xs font-semibold tracking-[0.16em] text-red-700 uppercase dark:text-red-400">
-            Return
+            Return 20/4
           </p>
           <div className="mt-3 flex flex-wrap items-center gap-2">
             <MapPin location="Airport" label="Vienna Airport" />
