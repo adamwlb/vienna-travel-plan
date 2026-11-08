@@ -10,9 +10,9 @@ export default function TripInfoPage() {
       <div className="mt-8 space-y-4">
         <InfoCard>
           <ContentSection title="Flights" headingLevel={2}>
-            <div className="mt-4 grid divide-y divide-amber-200 sm:grid-cols-2 sm:divide-x sm:divide-y-0 dark:divide-amber-900/70">
+            <div className="mt-4 grid divide-y divide-red-200 sm:grid-cols-2 sm:divide-x sm:divide-y-0 dark:divide-red-900/70">
               <div className="py-3 first:pt-0 sm:py-0 sm:pr-5">
-                <p className="text-xs font-semibold tracking-[0.16em] text-amber-700 uppercase dark:text-amber-400">
+                <p className="text-xs font-semibold tracking-[0.16em] text-red-700 uppercase dark:text-red-400">
                   Outbound
                 </p>
                 <div className="mt-3 flex flex-wrap items-center gap-2">
@@ -28,21 +28,21 @@ export default function TripInfoPage() {
                   <p className="flex items-center gap-2 text-sm text-zinc-600 dark:text-zinc-300">
                     <Clock9
                       aria-hidden="true"
-                      className="size-4 text-amber-800 dark:text-amber-300"
+                      className="size-4 text-red-800 dark:text-red-300"
                     />
                     <span>Departure: [PH]</span>
                   </p>
                   <p className="flex items-center gap-2 text-sm text-zinc-600 dark:text-zinc-300">
                     <Clock
                       aria-hidden="true"
-                      className="size-4 text-amber-800 dark:text-amber-300"
+                      className="size-4 text-red-800 dark:text-red-300"
                     />
                     <span>Arrival: [PH]</span>
                   </p>
                 </div>
               </div>
               <div className="py-3 last:pb-0 sm:py-0 sm:pl-5">
-                <p className="text-xs font-semibold tracking-[0.16em] text-amber-700 uppercase dark:text-amber-400">
+                <p className="text-xs font-semibold tracking-[0.16em] text-red-700 uppercase dark:text-red-400">
                   Return
                 </p>
                 <div className="mt-3 flex flex-wrap items-center gap-2">
@@ -58,14 +58,14 @@ export default function TripInfoPage() {
                   <p className="flex items-center gap-2 text-sm text-zinc-600 dark:text-zinc-300">
                     <Clock9
                       aria-hidden="true"
-                      className="size-4 text-amber-800 dark:text-amber-300"
+                      className="size-4 text-red-800 dark:text-red-300"
                     />
                     <span>Departure: [PH]</span>
                   </p>
                   <p className="flex items-center gap-2 text-sm text-zinc-600 dark:text-zinc-300">
                     <Clock
                       aria-hidden="true"
-                      className="size-4 text-amber-800 dark:text-amber-300"
+                      className="size-4 text-red-800 dark:text-red-300"
                     />
                     <span>Arrival: [PH]</span>
                   </p>
@@ -90,9 +90,9 @@ export default function TripInfoPage() {
               </p>
               <MapPin location="Hotel" />
             </div>
-            <div className="mt-4 grid divide-y divide-amber-200 sm:grid-cols-2 sm:divide-x sm:divide-y-0 dark:divide-amber-900/70">
+            <div className="mt-4 grid divide-y divide-red-200 sm:grid-cols-2 sm:divide-x sm:divide-y-0 dark:divide-red-900/70">
               <div className="py-3 first:pt-0 sm:py-0 sm:pr-5">
-                <p className="text-xs font-semibold tracking-[0.16em] text-amber-700 uppercase dark:text-amber-400">
+                <p className="text-xs font-semibold tracking-[0.16em] text-red-700 uppercase dark:text-red-400">
                   Check-in
                 </p>
                 <p className="mt-2 text-lg font-semibold text-zinc-900 dark:text-zinc-100">
@@ -101,13 +101,13 @@ export default function TripInfoPage() {
                 <p className="flex items-center gap-2 text-sm text-zinc-600 dark:text-zinc-300">
                   <Clock3
                     aria-hidden="true"
-                    className="size-4 text-amber-800 dark:text-amber-300"
+                    className="size-4 text-red-800 dark:text-red-300"
                   />
                   From 3pm
                 </p>
               </div>
               <div className="py-3 last:pb-0 sm:py-0 sm:pl-5">
-                <p className="text-xs font-semibold tracking-[0.16em] text-amber-700 uppercase dark:text-amber-400">
+                <p className="text-xs font-semibold tracking-[0.16em] text-red-700 uppercase dark:text-red-400">
                   Check-out
                 </p>
                 <p className="mt-2 text-lg font-semibold text-zinc-900 dark:text-zinc-100">
@@ -116,7 +116,7 @@ export default function TripInfoPage() {
                 <p className="flex items-center gap-2 text-sm text-zinc-600 dark:text-zinc-300">
                   <Clock12
                     aria-hidden="true"
-                    className="size-4 text-amber-800 dark:text-amber-300"
+                    className="size-4 text-red-800 dark:text-red-300"
                   />
                   By 12pm
                 </p>

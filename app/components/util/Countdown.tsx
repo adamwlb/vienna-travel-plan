@@ -1,6 +1,6 @@
 export default function Countdown({ date }: { date: Date }) {
   return (
-    <h2 className="mx-auto max-w-xs text-center text-3xl font-semibold leading-10 tracking-tight text-amber-700 dark:text-amber-400">
+    <h2 className="mx-auto max-w-xs text-center text-3xl font-semibold leading-10 tracking-tight text-red-700 dark:text-red-400">
       {getCountdownString(date)}
     </h2>
   );

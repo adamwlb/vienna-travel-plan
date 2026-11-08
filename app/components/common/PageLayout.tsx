@@ -13,7 +13,7 @@ export default function PageLayout({
 }: PageLayoutProps) {
   return (
     <main className="mx-auto w-full max-w-3xl px-6 py-12">
-      <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-amber-700 dark:text-amber-400">
+      <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-red-700 dark:text-red-400">
         {title}
       </h1>
       {description && (

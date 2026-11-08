@@ -16,7 +16,7 @@ export default function ContentSection({
   children,
 }: ContentSectionProps) {
   const Heading = headingLevel === 2 ? "h2" : "h3";
-  const headingColor = "text-amber-700 dark:text-amber-400";
+  const headingColor = "text-red-700 dark:text-red-400";
 
   return (
     <section className="grid gap-3 sm:grid-cols-[minmax(0,1fr)_auto] sm:items-center">

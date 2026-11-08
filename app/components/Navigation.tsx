@@ -20,7 +20,7 @@ export default function Navigation() {
       <div className="mx-auto flex w-full max-w-3xl flex-wrap items-center justify-between gap-4 px-6 py-4">
         <Link
           aria-label="Vienna Travel Guide home"
-          className="flex items-center gap-2 font-semibold tracking-tight text-amber-700 dark:text-amber-400"
+          className="flex items-center gap-2 font-semibold tracking-tight text-red-700 dark:text-red-400"
           href="/"
         >
           <svg
@@ -38,7 +38,7 @@ export default function Navigation() {
           {navItems.map(({ label, href, icon: Icon }) => (
             <Link
               key={href}
-              className="flex items-center gap-1.5 font-medium text-amber-700 transition-colors hover:text-amber-800 hover:underline dark:text-amber-400 dark:hover:text-amber-300"
+              className="flex items-center gap-1.5 font-medium text-red-700 transition-colors hover:text-red-800 hover:underline dark:text-red-400 dark:hover:text-red-300"
               href={href}
             >
               <Icon aria-hidden="true" className="size-4" />

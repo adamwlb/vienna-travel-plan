@@ -3,10 +3,10 @@ import type { ViennaLocation } from "@/app/helpers/ViennaLocation";
 import { getGoogleMapsUrl } from "@/app/helpers/maps";
 
 const sharedPinClasses = [
-  "inline-flex shrink-0 rounded-full border border-amber-200 text-amber-800",
-  "transition-colors hover:bg-amber-50 focus-visible:outline-2",
-  "focus-visible:outline-offset-2 focus-visible:outline-amber-700",
-  "dark:border-amber-800 dark:text-amber-300 dark:hover:bg-zinc-800",
+  "inline-flex shrink-0 rounded-full border border-red-200 text-red-800",
+  "transition-colors hover:bg-red-50 focus-visible:outline-2",
+  "focus-visible:outline-offset-2 focus-visible:outline-red-700",
+  "dark:border-red-800 dark:text-red-300 dark:hover:bg-zinc-800",
 ].join(" ");
 
 const labeledPinClasses = [

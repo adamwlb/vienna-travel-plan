@@ -11,14 +11,14 @@ export default function ItineraryDay({
   return (
     <InfoCard>
       <div className="mb-4 flex items-center gap-3">
-        <span className="flex size-9 shrink-0 items-center justify-center rounded-full bg-amber-700 text-sm font-semibold text-white dark:bg-amber-500 dark:text-zinc-950">
+        <span className="flex size-9 shrink-0 items-center justify-center rounded-full bg-red-50 text-sm font-semibold text-red-700 dark:bg-red-950/60 dark:text-red-400">
           {day}
         </span>
-        <p className="text-xs font-semibold tracking-[0.16em] text-amber-700 uppercase dark:text-amber-400">
+        <p className="text-xs font-semibold tracking-[0.16em] text-red-700 uppercase dark:text-red-400">
           Day {day}
         </p>
       </div>
-      <div className="space-y-4 border-l border-amber-200 pl-4 sm:pl-5 dark:border-amber-900/70">
+      <div className="space-y-4 border-l border-red-200 pl-4 sm:pl-5 dark:border-red-900/70">
         {children}
       </div>
     </InfoCard>
