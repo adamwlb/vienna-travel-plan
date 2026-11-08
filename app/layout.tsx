@@ -9,8 +9,8 @@ const dmSans = DM_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "Vienna Travel Guide",
-  description: "The companion site for our Vienna trip.",
+  title: "Birthday Travel Guide",
+  description: "The companion site for a special birthday trip.",
   robots: {
     index: false,
   },
@@ -18,10 +18,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html
-      lang="en"
-      className={`${dmSans.variable} h-full antialiased`}
-    >
+    <html lang="en" className={`${dmSans.variable} h-full antialiased`}>
       <body className="min-h-full flex flex-col">
         <Navigation />
         {children}
