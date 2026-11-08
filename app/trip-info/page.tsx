@@ -2,6 +2,7 @@ import ContentSection from "../components/common/ContentSection";
 import PageLayout from "../components/common/PageLayout";
 import InfoCard from "../components/common/InfoCard";
 import MapPin from "../components/util/MapPin";
+import { Clock3, Clock12 } from "lucide-react";
 
 export default function TripInfoPage() {
   return (
@@ -16,6 +17,14 @@ export default function TripInfoPage() {
               </span>
               <MapPin location="Airport" label="Vienna Airport" />
             </div>
+          </ContentSection>
+        </InfoCard>
+        <InfoCard>
+          <ContentSection title="Airport transfer" headingLevel={2}>
+            <p className="text-zinc-600 dark:text-zinc-300">
+              For airport transfer, take the ÖBB S-Bahn (Line S7) to/from the
+              city centre.
+            </p>
           </ContentSection>
         </InfoCard>
         <InfoCard>
@@ -35,6 +44,10 @@ export default function TripInfoPage() {
                   Thursday 15th
                 </p>
                 <p className="flex items-center gap-2 text-sm text-zinc-600 dark:text-zinc-300">
+                  <Clock3
+                    aria-hidden="true"
+                    className="size-4 text-amber-800 dark:text-amber-300"
+                  />
                   From 3pm
                 </p>
               </div>
@@ -46,10 +59,25 @@ export default function TripInfoPage() {
                   Tuesday 20th
                 </p>
                 <p className="flex items-center gap-2 text-sm text-zinc-600 dark:text-zinc-300">
+                  <Clock12
+                    aria-hidden="true"
+                    className="size-4 text-amber-800 dark:text-amber-300"
+                  />
                   By 12pm
                 </p>
               </div>
             </div>
+          </ContentSection>
+        </InfoCard>
+        <InfoCard>
+          <ContentSection title="Getting Around" headingLevel={2}>
+            <p className="text-zinc-600 dark:text-zinc-300">
+              Vienna is very well connected via metro.
+            </p>
+            <p className="text-zinc-600 dark:text-zinc-300">
+              A 7 day flexible pass public transport pass (7 Tage Wien) is
+              available through the WienMobil app.
+            </p>
           </ContentSection>
         </InfoCard>
       </div>

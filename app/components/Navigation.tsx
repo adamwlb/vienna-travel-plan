@@ -10,7 +10,6 @@ export default function Navigation() {
         {[
           ["Home", "/"],
           ["Itinerary", "/itinerary"],
-          ["Getting Around", "/getting-around"],
           ["Trip Info", "/trip-info"],
         ].map(([label, href]) => (
           <Link
