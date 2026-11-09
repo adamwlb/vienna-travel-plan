@@ -4,14 +4,14 @@ import GoogleMapsLink from "../common/GoogleMapsLink";
 export default function Hotel() {
   return (
     <section className="space-y-3">
-      <div className="flex flex-wrap items-center justify-between gap-3">
-        <div className="space-y-1">
+      <div className="flex items-start gap-3">
+        <div className="min-w-0 flex-1 space-y-1">
           <h2 className="text-xs font-semibold tracking-[0.16em] text-red-700 uppercase dark:text-red-400">
             Hotel
           </h2>
-          <h3 className="flex items-center gap-2 text-xl font-semibold tracking-tight text-red-700 dark:text-red-400">
+          <h3 className="flex min-w-0 items-center gap-2 text-xl font-semibold tracking-tight text-red-700 dark:text-red-400">
             <HotelIcon aria-hidden="true" className="size-5 shrink-0" />
-            Hampton By Hilton Vienna City West
+            <span>Hampton By Hilton Vienna City West</span>
           </h3>
         </div>
         <GoogleMapsLink location="Hotel" />

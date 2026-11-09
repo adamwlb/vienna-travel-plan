@@ -16,7 +16,7 @@ const labeledPinClasses = [
 
 const iconOnlyPinClasses = [
   sharedPinClasses,
-  "size-9 items-center justify-center",
+  "size-12 items-center justify-center",
 ].join(" ");
 
 const getPinClasses = (label: string | undefined): string => {
@@ -41,7 +41,7 @@ export default function GoogleMapsLink({
       rel="noopener noreferrer"
       target="_blank"
     >
-      <MapPin aria-hidden="true" className="size-4 shrink-0" />
+      <MapPin aria-hidden="true" className="size-5 shrink-0" />
       {label && <span>{label}</span>}
     </a>
   );
