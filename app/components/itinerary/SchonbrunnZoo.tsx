@@ -1,5 +1,5 @@
 import ContentSection from "../common/ContentSection";
-import MapPin from "../common/MapPin";
+import GoogleMapsLink from "../common/GoogleMapsLink";
 import { Panda } from "lucide-react";
 
 export default function SchonbrunnZoo() {
@@ -8,7 +8,7 @@ export default function SchonbrunnZoo() {
       title="Schonbrunn Zoo"
       headingLevel={3}
       icon={<Panda aria-hidden="true" className="size-5 shrink-0" />}
-      button={<MapPin location="Schonbrunn Zoo" />}
+      button={<GoogleMapsLink location="Schonbrunn Zoo" />}
     >
       <p>
         42-acre zoo, allegedly the oldest in the world, and UNESCO World

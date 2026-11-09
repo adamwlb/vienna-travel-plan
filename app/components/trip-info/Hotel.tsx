@@ -1,5 +1,5 @@
 import { Clock12, Clock3, Hotel as HotelIcon } from "lucide-react";
-import MapPin from "../common/MapPin";
+import GoogleMapsLink from "../common/GoogleMapsLink";
 
 export default function Hotel() {
   return (
@@ -14,7 +14,7 @@ export default function Hotel() {
             Hampton By Hilton Vienna City West
           </h3>
         </div>
-        <MapPin location="Hotel" />
+        <GoogleMapsLink location="Hotel" />
       </div>
       <div className="mt-4 grid divide-y divide-red-200 sm:grid-cols-2 sm:divide-x sm:divide-y-0 dark:divide-red-900/70">
         <div className="py-3 first:pt-0 sm:py-0 sm:pr-5">

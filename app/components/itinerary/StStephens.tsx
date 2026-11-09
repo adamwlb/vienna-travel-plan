@@ -1,5 +1,5 @@
 import ContentSection from "../common/ContentSection";
-import MapPin from "../common/MapPin";
+import GoogleMapsLink from "../common/GoogleMapsLink";
 import { Church } from "lucide-react";
 
 export default function StStephens() {
@@ -8,7 +8,7 @@ export default function StStephens() {
       title="St. Stephen's Cathedral"
       headingLevel={3}
       icon={<Church aria-hidden="true" className="size-5 shrink-0" />}
-      button={<MapPin location="St Stephen's Cathedral" />}
+      button={<GoogleMapsLink location="St Stephen's Cathedral" />}
     >
       <p>
         Roman Catholic Church built on the ruins of two earlier churches, famous

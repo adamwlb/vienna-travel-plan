@@ -1,5 +1,5 @@
 import ContentSection from "../common/ContentSection";
-import MapPin from "../common/MapPin";
+import GoogleMapsLink from "../common/GoogleMapsLink";
 import { Wine } from "lucide-react";
 
 export default function WineTour() {
@@ -11,15 +11,15 @@ export default function WineTour() {
     >
       <p>Visit Heurigers (wine taverns) on a walk.</p>
       <div className="flex flex-wrap items-center gap-2">
-        <MapPin location="Grinzing" label="Grinzing" />
+        <GoogleMapsLink location="Grinzing" label="Grinzing" />
         <span aria-hidden="true" className="text-zinc-500">
           →
         </span>
-        <MapPin location="Nussberg Hall" label="Nussberg" />
+        <GoogleMapsLink location="Nussberg Hall" label="Nussberg" />
         <span aria-hidden="true" className="text-zinc-500">
           →
         </span>
-        <MapPin location="Nussdorf" label="Nussdorf" />
+        <GoogleMapsLink location="Nussdorf" label="Nussdorf" />
       </div>
     </ContentSection>
   );

@@ -1,5 +1,5 @@
 import { Clock, Clock9, Plane } from "lucide-react";
-import MapPin from "../common/MapPin";
+import GoogleMapsLink from "../common/GoogleMapsLink";
 
 export default function Flights() {
   return (
@@ -16,16 +16,20 @@ export default function Flights() {
       <div className="mt-4 grid divide-y divide-red-200 sm:grid-cols-2 sm:divide-x sm:divide-y-0 dark:divide-red-900/70">
         <div className="py-3 first:pt-0 sm:py-0 sm:pr-5">
           <p className="text-xs font-semibold tracking-[0.16em] text-red-700 uppercase dark:text-red-400">
-            Outbound 15/4
+            Outbound
+          </p>
+          <p className="mt-2 text-lg font-semibold text-zinc-900 dark:text-zinc-100">
+            Thursday 15th
           </p>
           <div className="mt-3 flex flex-wrap items-center gap-2">
-            <span className="text-sm text-zinc-600 dark:text-zinc-300">
-              [PH]
-            </span>
+            <GoogleMapsLink location="Manchester Airport" label="Manchester" />
             <span aria-hidden="true" className="text-zinc-500">
               →
             </span>
-            <MapPin location="Airport" label="Vienna Airport" />
+            <GoogleMapsLink
+              location="Vienna International Airport"
+              label="Vienna"
+            />
           </div>
           <div className="mt-3 space-y-2">
             <p className="flex items-center gap-2 text-sm text-zinc-600 dark:text-zinc-300">
@@ -46,16 +50,20 @@ export default function Flights() {
         </div>
         <div className="py-3 last:pb-0 sm:py-0 sm:pl-5">
           <p className="text-xs font-semibold tracking-[0.16em] text-red-700 uppercase dark:text-red-400">
-            Return 20/4
+            Return
+          </p>
+          <p className="mt-2 text-lg font-semibold text-zinc-900 dark:text-zinc-100">
+            Tuesday 20th
           </p>
           <div className="mt-3 flex flex-wrap items-center gap-2">
-            <MapPin location="Airport" label="Vienna Airport" />
+            <GoogleMapsLink
+              location="Vienna International Airport"
+              label="Vienna"
+            />
             <span aria-hidden="true" className="text-zinc-500">
               →
             </span>
-            <span className="text-sm text-zinc-600 dark:text-zinc-300">
-              [PH]
-            </span>
+            <GoogleMapsLink location="Manchester Airport" label="Manchester" />
           </div>
           <div className="mt-3 space-y-2">
             <p className="flex items-center gap-2 text-sm text-zinc-600 dark:text-zinc-300">

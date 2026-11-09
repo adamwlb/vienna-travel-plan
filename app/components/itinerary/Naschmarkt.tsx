@@ -1,5 +1,5 @@
 import ContentSection from "../common/ContentSection";
-import MapPin from "../common/MapPin";
+import GoogleMapsLink from "../common/GoogleMapsLink";
 import { Utensils } from "lucide-react";
 
 export default function Naschmarkt() {
@@ -8,7 +8,7 @@ export default function Naschmarkt() {
       title="Naschmarkt"
       headingLevel={3}
       icon={<Utensils aria-hidden="true" className="size-5 shrink-0" />}
-      button={<MapPin location="Naschmarkt" />}
+      button={<GoogleMapsLink location="Naschmarkt" />}
     >
       <p>Amazing street food!</p>
     </ContentSection>

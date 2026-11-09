@@ -1,5 +1,5 @@
 import ContentSection from "../common/ContentSection";
-import MapPin from "../common/MapPin";
+import GoogleMapsLink from "../common/GoogleMapsLink";
 import { Castle } from "lucide-react";
 
 export default function SchonbrunnPalace() {
@@ -8,7 +8,7 @@ export default function SchonbrunnPalace() {
       title="Schonbrunn Palace"
       headingLevel={3}
       icon={<Castle aria-hidden="true" className="size-5 shrink-0" />}
-      button={<MapPin location="Schonbrunn Palace" />}
+      button={<GoogleMapsLink location="Schonbrunn Palace" />}
     >
       <p>
         1,441-room Baroque palace with over 300 years of history, beautiful

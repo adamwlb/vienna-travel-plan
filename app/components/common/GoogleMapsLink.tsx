@@ -1,5 +1,5 @@
-import { MapPin as MapPinIcon } from "lucide-react";
-import type { ViennaLocation } from "@/app/helpers/ViennaLocation";
+import { MapPin } from "lucide-react";
+import type { MapLocation } from "@/app/helpers/maps";
 import { getGoogleMapsUrl } from "@/app/helpers/maps";
 
 const sharedPinClasses = [
@@ -26,11 +26,11 @@ const getPinClasses = (label: string | undefined): string => {
   return iconOnlyPinClasses;
 };
 
-export default function MapPin({
+export default function GoogleMapsLink({
   location,
   label,
 }: {
-  location: ViennaLocation;
+  location: MapLocation;
   label?: string;
 }) {
   return (
@@ -41,7 +41,7 @@ export default function MapPin({
       rel="noopener noreferrer"
       target="_blank"
     >
-      <MapPinIcon aria-hidden="true" className="size-4 shrink-0" />
+      <MapPin aria-hidden="true" className="size-4 shrink-0" />
       {label && <span>{label}</span>}
     </a>
   );
