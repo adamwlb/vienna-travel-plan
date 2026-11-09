@@ -3,6 +3,9 @@
 import { useState } from "react";
 import { Eye } from "lucide-react";
 
+const buttonStyleClasses =
+  "inline-flex items-center gap-2 rounded-full border border-red-200 px-4 py-2 text-sm font-medium text-red-800 transition-colors hover:bg-red-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-red-700 dark:border-red-800 dark:text-red-300 dark:hover:bg-zinc-800 dark:focus-visible:outline-red-400";
+
 export default function SurpriseDestination() {
   const [isRevealed, setIsRevealed] = useState(false);
 
@@ -12,7 +15,7 @@ export default function SurpriseDestination() {
         <span
           id="surprise-destination"
           aria-hidden={!isRevealed}
-          className={isRevealed ? undefined : "select-none blur-md"}
+          className={isRevealed ? undefined : "select-none blur-xl"}
         >
           Vienna
         </span>
@@ -27,9 +30,9 @@ export default function SurpriseDestination() {
         aria-hidden={isRevealed}
         disabled={isRevealed}
         tabIndex={isRevealed ? -1 : undefined}
-        className={`inline-flex items-center gap-2 rounded-full border border-red-200 px-4 py-2 text-sm font-medium text-red-800 transition-colors hover:bg-red-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-red-700 dark:border-red-800 dark:text-red-300 dark:hover:bg-zinc-800 dark:focus-visible:outline-red-400 ${
-          isRevealed ? "invisible" : ""
-        }`}
+        className={
+          isRevealed ? `${buttonStyleClasses} invisible` : buttonStyleClasses
+        }
         onClick={() => setIsRevealed(true)}
       >
         <Eye aria-hidden="true" className="size-4" />
