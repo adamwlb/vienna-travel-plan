@@ -11,7 +11,7 @@ export default function NationalLibrary() {
       button={<GoogleMapsLink location="National Library" />}
     >
       <p>
-        The largest library in Austria, with more than 12 million items and a a
+        The largest library in Austria, with more than 12 million items and a
         grand state hall to explore.
       </p>
     </ContentSection>

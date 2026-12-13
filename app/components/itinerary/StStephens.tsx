@@ -12,7 +12,7 @@ export default function StStephens() {
     >
       <p>
         Roman Catholic Church built on the ruins of two earlier churches, famous
-        for its multi-coloured tile roof and 137-foot high south tower.
+        for its multi-coloured tile roof and 137-foot-high south tower.
       </p>
     </ContentSection>
   );
