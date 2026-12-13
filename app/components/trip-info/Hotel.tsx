@@ -6,7 +6,7 @@ export default function Hotel() {
     <section className="space-y-3">
       <div className="flex items-start gap-3">
         <div className="min-w-0 flex-1 space-y-1">
-          <h2 className="text-xs font-semibold tracking-[0.16em] text-red-700 uppercase dark:text-red-400">
+          <h2 className="text-xs font-semibold tracking-[0.16em] text-red-700 dark:text-red-400">
             Hotel
           </h2>
           <h3 className="flex min-w-0 items-center gap-2 text-xl font-semibold tracking-tight text-red-700 dark:text-red-400">
@@ -18,7 +18,7 @@ export default function Hotel() {
       </div>
       <div className="mt-4 grid divide-y divide-red-200 sm:grid-cols-2 sm:divide-x sm:divide-y-0 dark:divide-red-900/70">
         <div className="py-3 first:pt-0 sm:py-0 sm:pr-5">
-          <p className="text-xs font-semibold tracking-[0.16em] text-red-700 uppercase dark:text-red-400">
+          <p className="text-xs font-semibold tracking-[0.16em] text-red-700 dark:text-red-400">
             Check-in
           </p>
           <p className="mt-2 text-lg font-semibold text-zinc-900 dark:text-zinc-100">
@@ -33,7 +33,7 @@ export default function Hotel() {
           </p>
         </div>
         <div className="py-3 last:pb-0 sm:py-0 sm:pl-5">
-          <p className="text-xs font-semibold tracking-[0.16em] text-red-700 uppercase dark:text-red-400">
+          <p className="text-xs font-semibold tracking-[0.16em] text-red-700 dark:text-red-400">
             Check-out
           </p>
           <p className="mt-2 text-lg font-semibold text-zinc-900 dark:text-zinc-100">

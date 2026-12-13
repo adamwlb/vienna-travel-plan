@@ -5,7 +5,7 @@ export default function Home() {
   return (
     <main className="mx-auto flex w-full max-w-3xl flex-1 items-center px-6 py-16">
       <section className="w-full text-center">
-        <p className="text-sm font-semibold tracking-[0.2em] text-red-700 uppercase dark:text-red-400">
+        <p className="text-sm font-semibold tracking-[0.2em] text-red-700 dark:text-red-400">
           Happy 30th Birthday!
         </p>
         <SurpriseDestination />

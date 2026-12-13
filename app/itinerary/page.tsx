@@ -14,25 +14,25 @@ export default function ItineraryPage() {
   return (
     <PageLayout title="Itinerary" description="My suggested itinerary.">
       <div className="mt-8 space-y-5">
-        <ItineraryDay day={0}>
+        <ItineraryDay day={0} date="Thursday 15th">
           <Arrival />
         </ItineraryDay>
-        <ItineraryDay day={1}>
+        <ItineraryDay day={1} date="Friday 16th">
           <SchonbrunnPalace />
           <SchonbrunnZoo />
         </ItineraryDay>
-        <ItineraryDay day={2}>
+        <ItineraryDay day={2} date="Saturday 17th">
           <StStephens />
           <NationalLibrary />
           <Naschmarkt />
         </ItineraryDay>
-        <ItineraryDay day={3}>
+        <ItineraryDay day={3} date="Sunday 18th">
           <WineTour />
         </ItineraryDay>
-        <ItineraryDay day={4}>
+        <ItineraryDay day={4} date="Monday 19th">
           <FreeDay />
         </ItineraryDay>
-        <ItineraryDay day={5}>
+        <ItineraryDay day={5} date="Tuesday 20th">
           <Departure />
         </ItineraryDay>
       </div>

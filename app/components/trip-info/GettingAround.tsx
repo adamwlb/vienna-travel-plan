@@ -3,7 +3,7 @@ import { MapPinned, TrainFront, TramFront } from "lucide-react";
 export default function GettingAround() {
   return (
     <section className="space-y-3">
-      <h2 className="text-xs font-semibold tracking-[0.16em] text-red-700 uppercase dark:text-red-400">
+      <h2 className="text-xs font-semibold tracking-[0.16em] text-red-700 dark:text-red-400">
         Getting Around
       </h2>
       <div className="space-y-4">

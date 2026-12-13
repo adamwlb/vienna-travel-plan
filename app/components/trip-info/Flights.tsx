@@ -5,7 +5,7 @@ export default function Flights() {
   return (
     <section className="space-y-3">
       <div className="space-y-1">
-        <p className="text-xs font-semibold tracking-[0.16em] text-red-700 uppercase dark:text-red-400">
+        <p className="text-xs font-semibold tracking-[0.16em] text-red-700 dark:text-red-400">
           Travel
         </p>
         <h2 className="flex items-center gap-2 text-xl font-semibold tracking-tight text-red-700 dark:text-red-400">
@@ -15,7 +15,7 @@ export default function Flights() {
       </div>
       <div className="mt-4 grid divide-y divide-red-200 sm:grid-cols-2 sm:divide-x sm:divide-y-0 dark:divide-red-900/70">
         <div className="py-3 first:pt-0 sm:py-0 sm:pr-5">
-          <p className="text-xs font-semibold tracking-[0.16em] text-red-700 uppercase dark:text-red-400">
+          <p className="text-xs font-semibold tracking-[0.16em] text-red-700 dark:text-red-400">
             Outbound
           </p>
           <p className="mt-2 text-lg font-semibold text-zinc-900 dark:text-zinc-100">
@@ -37,19 +37,19 @@ export default function Flights() {
                 aria-hidden="true"
                 className="size-4 text-red-800 dark:text-red-300"
               />
-              <span>Departure: [PH]</span>
+              <span>Departure: TBD</span>
             </p>
             <p className="flex items-center gap-2 text-sm text-zinc-600 dark:text-zinc-300">
               <Clock
                 aria-hidden="true"
                 className="size-4 text-red-800 dark:text-red-300"
               />
-              <span>Arrival: [PH]</span>
+              <span>Arrival: TBD</span>
             </p>
           </div>
         </div>
         <div className="py-3 last:pb-0 sm:py-0 sm:pl-5">
-          <p className="text-xs font-semibold tracking-[0.16em] text-red-700 uppercase dark:text-red-400">
+          <p className="text-xs font-semibold tracking-[0.16em] text-red-700 dark:text-red-400">
             Return
           </p>
           <p className="mt-2 text-lg font-semibold text-zinc-900 dark:text-zinc-100">
@@ -71,14 +71,14 @@ export default function Flights() {
                 aria-hidden="true"
                 className="size-4 text-red-800 dark:text-red-300"
               />
-              <span>Departure: [PH]</span>
+              <span>Departure: TBD</span>
             </p>
             <p className="flex items-center gap-2 text-sm text-zinc-600 dark:text-zinc-300">
               <Clock
                 aria-hidden="true"
                 className="size-4 text-red-800 dark:text-red-300"
               />
-              <span>Arrival: [PH]</span>
+              <span>Arrival: TBD</span>
             </p>
           </div>
         </div>
