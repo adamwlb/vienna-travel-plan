@@ -1,4 +1,4 @@
-# Your Travel Guide
+# Travel Guide
 
 A lightweight, responsive travel guide with:
 
@@ -39,9 +39,8 @@ deployable site in the `out/` directory.
 
 ## Deployment
 
-Firebase Hosting serves the exported `out/` directory. The Hosting target
-`travel-guide` maps to the neutral site ID `fab-30-guide` (the
-`fab-30-guide.web.app` domain).
+Firebase Hosting serves the exported `out/` directory through the
+`travel-guide` target.
 
 GitHub Actions handles deployment:
 
@@ -49,13 +48,11 @@ GitHub Actions handles deployment:
   preview deployment.
 - Pushes to `main` deploy to the live channel.
 
-The workflows use the `FIREBASE_SERVICE_ACCOUNT_VIENNA_TRAVEL_PLAN` GitHub
-secret. The target mapping is in `.firebaserc`, and Hosting configuration is
-in `firebase.json`.
-
 ## Project structure
 
 ```text
+.github/
+  workflows/    GitHub Actions workflows
 app/
   components/
     common/       Shared layout, navigation, cards, and map link
@@ -67,6 +64,8 @@ app/
   trip-info/      Trip information route
   page.tsx        Home route
   layout.tsx      Root layout and metadata
+.firebaserc       Firebase Hosting target mapping
+firebase.json     Firebase Hosting configuration
 ```
 
 ## Built with
