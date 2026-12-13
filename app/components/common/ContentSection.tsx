@@ -20,7 +20,7 @@ export default function ContentSection({
 
   return (
     <section className="space-y-1">
-      <div className="flex items-center justify-between gap-3">
+      <div className="flex min-h-12 items-center justify-between gap-3">
         <Heading
           className={`flex min-w-0 flex-1 items-center gap-2 text-xl font-semibold tracking-tight ${headingColor}`}
         >

@@ -19,29 +19,39 @@ const iconOnlyPinClasses = [
   "size-12 items-center justify-center",
 ].join(" ");
 
-const getPinClasses = (label: string | undefined): string => {
+const compactPinClasses = [
+  sharedPinClasses,
+  "size-11 items-center justify-center",
+].join(" ");
+
+const getPinClasses = (label: string | undefined, compact: boolean): string => {
   if (label) {
     return labeledPinClasses;
   }
-  return iconOnlyPinClasses;
+  return compact ? compactPinClasses : iconOnlyPinClasses;
 };
 
 export default function GoogleMapsLink({
   location,
   label,
+  small = false,
 }: {
   location: MapLocation;
   label?: string;
+  small?: boolean;
 }) {
   return (
     <a
       aria-label={`Open ${location} in Google Maps`}
-      className={getPinClasses(label)}
+      className={getPinClasses(label, small)}
       href={getGoogleMapsUrl(location)}
       rel="noopener noreferrer"
       target="_blank"
     >
-      <MapPin aria-hidden="true" className="size-5 shrink-0" />
+      <MapPin
+        aria-hidden="true"
+        className={small ? "size-4 shrink-0" : "size-5 shrink-0"}
+      />
       {label && <span>{label}</span>}
     </a>
   );

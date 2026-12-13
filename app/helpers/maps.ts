@@ -8,7 +8,7 @@ export type MapLocation = "Schonbrunn Palace" |
   "Vienna International Airport" |
   "Manchester Airport" |
   "Grinzing" |
-  "Nussberg Hall" |
+  "Nussberg" |
   "Nussdorf";
 
 export const getGoogleMapsUrl = (location: MapLocation): string =>
@@ -24,6 +24,6 @@ const googleMapsUrls: Record<MapLocation, string> = {
   "Vienna International Airport": "https://maps.app.goo.gl/2RSZz4kc8rdPfKSw7",
   "Manchester Airport": "https://maps.app.goo.gl/YRAFNKAwAmFCpJ2R6",
   "Grinzing": "https://maps.app.goo.gl/QJ7nBEj82xAs95VM8",
-  "Nussberg Hall": "https://maps.app.goo.gl/BvsTVXZ96Tf7aGjaA",
+  "Nussberg": "https://maps.app.goo.gl/BvsTVXZ96Tf7aGjaA",
   "Nussdorf": "https://maps.app.goo.gl/XTJ7zic5jA8Ntmxh7",
 };
